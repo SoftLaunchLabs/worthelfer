@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Worthelfer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Worthelfer</h1>
+
+    <p class="subtitle">
+      Wörter mischen für Rätsel, Spiele und Übungen
+    </p>
+
+    <input
+      type="text"
+      id="wordInput"
+      placeholder="Gib ein deutsches Wort ein"
+    >
+
+   <select id="countSelect">
+  <option value="10">10 Ergebnisse</option>
+  <option value="25">25 Ergebnisse</option>
+  <option value="50">50 Ergebnisse</option>
+</select>
+
+<button onclick="generateScrambles()">
+  Mischungen erstellen
+</button>
+
+    <div id="results"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
