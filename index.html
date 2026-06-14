@@ -12,6 +12,12 @@
 
     <h1>Worthelfer</h1>
 
+    <div class="brand">
+      <span>by</span>
+      <img src="SLL_Logo_White_BlackOutline_Cropped.png" alt="SoftLaunchLabs Logo" class="brand-logo">
+      <span>SoftLaunchLabs</span>
+    </div>
+
     <p class="subtitle">
       Wörter mischen für Rätsel, Spiele und Übungen
     </p>
@@ -22,15 +28,27 @@
       placeholder="Gib ein deutsches Wort ein"
     >
 
-   <select id="countSelect">
-  <option value="10">10 Ergebnisse</option>
-  <option value="25">25 Ergebnisse</option>
-  <option value="50">50 Ergebnisse</option>
-</select>
+    <select id="countSelect">
+      <option value="10">Anzahl der Mischungen: 10</option>
+      <option value="25">Anzahl der Mischungen: 25</option>
+      <option value="50">Anzahl der Mischungen: 50</option>
+    </select>
 
-<button onclick="generateScrambles()">
-  Mischungen erstellen
-</button>
+    <button onclick="generateScrambles()">
+      Mischungen erstellen
+    </button>
+
+    <div style="height: 12px;"></div>
+
+    <button onclick="copyAllResults()">
+      Alle Ergebnisse kopieren
+    </button>
+
+    <div style="height: 12px;"></div>
+
+    <button onclick="resetTool()">
+      Zurücksetzen
+    </button>
 
     <div id="results"></div>
 
